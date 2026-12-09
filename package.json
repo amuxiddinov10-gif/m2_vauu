@@ -1,0 +1,13 @@
+{
+  "name": "m2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "M2 — akkauntlar do'koni: balans to'ldirish, AK sotib olish, buyurtmalar tarixi",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

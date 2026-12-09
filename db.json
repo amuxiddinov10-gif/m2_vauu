@@ -1,0 +1,415 @@
+{
+  "users": [
+    {
+      "id": "1a2c9b598fce7430",
+      "username": "admin",
+      "salt": "008ee7ad4ea480de916388e021b8c8c0",
+      "hash": "d96c6feb3bdbefccc95f919d600d786ff20ef7d2457fe1e014b816dbbbfe8ba92c521ee4b272d83cc9ec7452fee1de272f847694421e0835356a15e8388f3493",
+      "balance": 47161000,
+      "isAdmin": true,
+      "createdAt": 1796786587381
+    },
+    {
+      "id": "d7f82419f33cc50c",
+      "username": "asgyadgauwhda",
+      "salt": "dff9ff5797b2c8d69b1baf6ed88e26b4",
+      "hash": "2bbc205c51ea4e953f72875c0828cd7084a803d59e04b62c5bff966ede6e72382d1747c918412a100c054c47706b24b6729aa2b44eb5b4fef7273210e91d5700",
+      "balance": 250000,
+      "isAdmin": false,
+      "createdAt": 1796791023119
+    }
+  ],
+  "products": [
+    {
+      "id": "8ce2362bbf5284d9",
+      "category": "PUBG Mobile",
+      "tier": "Diamond",
+      "level": 56,
+      "evo": 200,
+      "weaponSkins": 40,
+      "suits": 7,
+      "emotes": 5,
+      "tags": [
+        "Mythic",
+        "Vehicle"
+      ],
+      "image": "/images/acc6.jpg",
+      "description": "7x Gun-Lab (4x Lv.3) · Mythic Lobby + Hoverboard Skate · 32x Classic Crates · 200 EVO · to'liq email dostupi",
+      "createdAt": 1795749787381,
+      "sold": 0,
+      "title": "Level 56 · Diamond",
+      "price": 280000,
+      "stock": [
+        {
+          "login": "pubg_l56_a",
+          "password": "Dia#56aa"
+        },
+        {
+          "login": "pubg_l56_b",
+          "password": "Dia#56bb"
+        }
+      ]
+    },
+    {
+      "id": "e63d5e259302f794",
+      "category": "PUBG Mobile",
+      "tier": "Gold",
+      "level": 60,
+      "evo": 350,
+      "weaponSkins": 45,
+      "suits": 10,
+      "emotes": 16,
+      "tags": [
+        "Mythic",
+        "Kill Message"
+      ],
+      "image": "/images/acc4.jpg",
+      "description": "3x Kill Msg qurol · JS9 Lv.3 · Godzilla Kar98K · Bear Pet · 2x Mythic ryukzak · 14 Mythic",
+      "createdAt": 1795836187381,
+      "sold": 0,
+      "title": "Level 60 · Gold",
+      "price": 320000,
+      "stock": [
+        {
+          "login": "pubg_l60_a",
+          "password": "Gold#60aa"
+        },
+        {
+          "login": "pubg_l60_b",
+          "password": "Gold#60bb"
+        }
+      ]
+    },
+    {
+      "id": "cb9ce6f3879554f9",
+      "category": "PUBG Mobile",
+      "tier": "Platinum",
+      "level": 54,
+      "evo": 260,
+      "weaponSkins": 40,
+      "suits": 4,
+      "emotes": 5,
+      "tags": [
+        "Glacier",
+        "M416",
+        "Mythic"
+      ],
+      "image": "/images/acc5.jpg",
+      "description": "Ace Master · Glacier M416 Lv.2 · Kar98K Lv.3 · 5 Mythic · 260 EVO",
+      "createdAt": 1795922587381,
+      "sold": 0,
+      "title": "Level 54 · Platinum",
+      "price": 390000,
+      "stock": [
+        {
+          "login": "pubg_l54_a",
+          "password": "Plat#54aa"
+        }
+      ]
+    },
+    {
+      "id": "fcf247434190f126",
+      "category": "PUBG Mobile",
+      "tier": "Gold",
+      "level": 63,
+      "evo": 400,
+      "weaponSkins": 36,
+      "suits": 47,
+      "emotes": 71,
+      "tags": [
+        "X-Suit",
+        "Mythic",
+        "All Skins"
+      ],
+      "image": "/images/acc2.jpg",
+      "description": "Galadria X-Suit · Mystic Protector Set · Wedding Tuxedo · Bunny Munchkin AKM · 11x Mythic · 8x Gun-Lab",
+      "createdAt": 1796008987381,
+      "sold": 0,
+      "title": "Level 63 · Gold",
+      "price": 450000,
+      "stock": [
+        {
+          "login": "pubg_l63_a",
+          "password": "Gold#63aa"
+        },
+        {
+          "login": "pubg_l63_b",
+          "password": "Gold#63bb"
+        }
+      ]
+    },
+    {
+      "id": "16e2b8ecd6a90d0f",
+      "category": "PUBG Mobile",
+      "tier": "Crown",
+      "level": 66,
+      "evo": 500,
+      "weaponSkins": 50,
+      "suits": 8,
+      "emotes": 18,
+      "tags": [
+        "M416",
+        "Mythic",
+        "Vehicle"
+      ],
+      "image": "/images/acc3.jpg",
+      "description": "UZI Pharaoh Lv.4 · M16A4 Lv.3 · AKM Dragon Lv.2 · Code Breaker · Pharaoh Buggy · 18 Mythic",
+      "createdAt": 1796095387381,
+      "sold": 0,
+      "title": "Level 66 · Crown",
+      "price": 560000,
+      "stock": [
+        {
+          "login": "pubg_l66_a",
+          "password": "Crown#66aa"
+        }
+      ]
+    },
+    {
+      "id": "bb889beee3217b85",
+      "category": "PUBG Mobile",
+      "tier": "Ace",
+      "level": 65,
+      "evo": 350,
+      "weaponSkins": 45,
+      "suits": 9,
+      "emotes": 22,
+      "tags": [
+        "M416",
+        "Kill Message",
+        "Mythic"
+      ],
+      "image": "/images/acc1.jpg",
+      "description": "4x Lv.3 Kill Msg (M24, UZI, Bizon, SLR) · M762 Unicorn Lv.3 · 9x Lab Guns · Ace Master · 22 Mythic",
+      "createdAt": 1796181787381,
+      "sold": 0,
+      "title": "Level 65 · Ace",
+      "price": 720000,
+      "stock": [
+        {
+          "login": "pubg_l65_a",
+          "password": "Ace#65aa"
+        },
+        {
+          "login": "pubg_l65_b",
+          "password": "Ace#65bb"
+        }
+      ]
+    },
+    {
+      "id": "1dcc39a3d3eb9b33",
+      "category": "PUBG Mobile",
+      "tier": "Ace",
+      "level": 72,
+      "evo": 500,
+      "weaponSkins": 50,
+      "suits": 3,
+      "emotes": 21,
+      "tags": [
+        "Glacier",
+        "Vehicle",
+        "Kill Message"
+      ],
+      "image": "/images/acc6.jpg",
+      "description": "Old S4 akkaunt · Vector Rose (Kill Message) · Glacier Jeep · S2 Emote · 3x Lab Guns · 500 EVO",
+      "createdAt": 1796268187381,
+      "sold": 0,
+      "title": "Level 72 · Ace",
+      "price": 980000,
+      "stock": [
+        {
+          "login": "pubg_l72_a",
+          "password": "Ace#72aa"
+        }
+      ]
+    },
+    {
+      "id": "fbdbc1e9a0db3b88",
+      "category": "PUBG Mobile",
+      "tier": "Ace",
+      "level": 71,
+      "evo": 800,
+      "weaponSkins": 60,
+      "suits": 18,
+      "emotes": 61,
+      "tags": [
+        "M416",
+        "Mythic",
+        "All Skins"
+      ],
+      "image": "/images/acc1.jpg",
+      "description": "59 Mythic to'plam · SCAR-L Lv.4 + M762 Unicorn Lv.4 + DP Lv.3 · Metro Pants & Red Blindfold · Skeleton Bike",
+      "createdAt": 1796354587381,
+      "sold": 0,
+      "title": "Level 71 · Ace",
+      "price": 1250000,
+      "stock": [
+        {
+          "login": "pubg_l71_a",
+          "password": "Ace#71aa"
+        },
+        {
+          "login": "pubg_l71_b",
+          "password": "Ace#71bb"
+        }
+      ]
+    },
+    {
+      "id": "3635b79b8f91b7ae",
+      "category": "PUBG Mobile",
+      "tier": "Ace",
+      "level": 75,
+      "evo": 800,
+      "weaponSkins": 55,
+      "suits": 20,
+      "emotes": 49,
+      "tags": [
+        "Mythic",
+        "All Skins",
+        "Conqueror"
+      ],
+      "image": "/images/acc5.jpg",
+      "description": "60 Mythics · DP-28 Lv.4 + M24, M762, SCAR-L, SLR & UMP Lv.3 · 409K Pop · Lv.75 Collection",
+      "createdAt": 1796440987381,
+      "sold": 0,
+      "title": "Level 75 · Ace",
+      "price": 1400000,
+      "stock": [
+        {
+          "login": "pubg_l75_a",
+          "password": "Ace#75aa"
+        }
+      ]
+    },
+    {
+      "id": "2b86a936cc6d16d3",
+      "category": "PUBG Mobile",
+      "tier": "Conqueror",
+      "level": 77,
+      "evo": 800,
+      "weaponSkins": 60,
+      "suits": 20,
+      "emotes": 58,
+      "tags": [
+        "X-Suit",
+        "Vehicle",
+        "Conqueror"
+      ],
+      "image": "/images/acc3.jpg",
+      "description": "Dravion X-Suit · M762 & UMP45 Lv.4 · 2x Upgradable Vehicle · 20x Lab Guns · 58 Mythic",
+      "createdAt": 1796527387381,
+      "sold": 0,
+      "title": "Level 77 · Conqueror",
+      "price": 1890000,
+      "stock": [
+        {
+          "login": "pubg_l77_a",
+          "password": "Cq#77aa"
+        }
+      ]
+    },
+    {
+      "id": "9a65047901ad4784",
+      "category": "PUBG Mobile",
+      "tier": "Conqueror",
+      "level": 82,
+      "evo": 1000,
+      "weaponSkins": 65,
+      "suits": 27,
+      "emotes": 115,
+      "tags": [
+        "Glacier",
+        "X-Suit",
+        "All Skins",
+        "Conqueror"
+      ],
+      "image": "/images/acc2.jpg",
+      "description": "115 Mythic Fashion · Glacier Lv.5 + AKM Codebreaker Lv.4 + UMP Outlawed Lv.4 · 27x Lab Guns · Old S9",
+      "createdAt": 1796613787381,
+      "sold": 1,
+      "title": "Level 82 · Conqueror",
+      "price": 2400000,
+      "stock": []
+    },
+    {
+      "id": "040bc9cde5e9eeca",
+      "category": "PUBG Mobile",
+      "tier": "Conqueror",
+      "level": 88,
+      "evo": 800,
+      "weaponSkins": 62,
+      "suits": 100,
+      "emotes": 100,
+      "tags": [
+        "Glacier",
+        "X-Suit",
+        "All Skins",
+        "Conqueror"
+      ],
+      "image": "/images/acc4.jpg",
+      "description": "Silver Guru Lv.7 · Glacier Lv.5 · 127/300 Mythic Fashion · McLaren supercar · Multiple Conqueror frames",
+      "createdAt": 1796700187381,
+      "sold": 1,
+      "title": "Level 88 · Conqueror",
+      "price": 3100000,
+      "stock": []
+    }
+  ],
+  "orders": [
+    {
+      "id": "72455ea817b1839f",
+      "userId": "1a2c9b598fce7430",
+      "productId": "9a65047901ad4784",
+      "title": "Level 82 · Conqueror",
+      "price": 2400000,
+      "login": "pubg_l82_a",
+      "password": "Cq#82aa",
+      "createdAt": 1796788461049
+    },
+    {
+      "id": "1311cbcf463ab4d8",
+      "userId": "1a2c9b598fce7430",
+      "productId": "040bc9cde5e9eeca",
+      "title": "Level 88 · Conqueror",
+      "price": 3100000,
+      "login": "pubg_l88_a",
+      "password": "Cq#88aa",
+      "createdAt": 1796791147737
+    }
+  ],
+  "topups": [
+    {
+      "id": "8ea6061c1080875a",
+      "userId": "1a2c9b598fce7430",
+      "username": "admin",
+      "amount": 50000000,
+      "senderCard": "4413597602574715",
+      "code": "",
+      "status": "paid",
+      "createdAt": 1796791140085
+    },
+    {
+      "id": "6586b88d6f546058",
+      "userId": "d7f82419f33cc50c",
+      "username": "asgyadgauwhda",
+      "amount": 250000,
+      "senderCard": "4413597602574715",
+      "code": "",
+      "status": "paid",
+      "createdAt": 1796791048596
+    },
+    {
+      "id": "0f5762a9635264c6",
+      "userId": "1a2c9b598fce7430",
+      "username": "admin",
+      "amount": 2661000,
+      "senderCard": "4413597602574715",
+      "code": "",
+      "status": "paid",
+      "createdAt": 1796788375176
+    }
+  ],
+  "sessions": {
+    "54d196aa17fcad94c10b8e7dccbae6f3": "1a2c9b598fce7430"
+  }
+}
